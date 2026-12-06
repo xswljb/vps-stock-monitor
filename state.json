@@ -5,12 +5,12 @@
     "price": 13.89,
     "plan_found": true,
     "sold_out_word": false,
-    "checked_at": "2026-12-06 05:43 UTC"
+    "checked_at": "2026-12-06 06:42 UTC"
   },
   "racknerd": {
     "status": "ok",
     "in_stock": true,
     "price": 21.99,
-    "checked_at": "2026-12-06 05:43 UTC"
+    "checked_at": "2026-12-06 06:42 UTC"
   }
 }
